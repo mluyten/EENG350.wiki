@@ -22,6 +22,7 @@ mini-project and identifies who is/are responsible for the task.
 
 The reflection logs (uploaded on Canvas) and CATME team ratings also need to be completed.
 
+![image](https://imgur.com/a/xwGT1Yx)
 ***
 # Links
 [Mini Project Repository](https://github.com/mluyten/EENG350/tree/master/Mini%20Project)
